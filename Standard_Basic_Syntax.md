@@ -8,9 +8,9 @@
 
 append(): add items to list
 
-     `items = []`
+`items = []`
 
- `items.append("item1")`
+`items.append("item1")`
 
  Output
  > ['item1']
