@@ -12,14 +12,12 @@
 
 `items.append("element1")`
 
- Output
- > ['element1']
+> ['element1']
 
 **clear(): Removes all the elements from the list**
 
 `items.clear()`
 
-Output
 > []
 
 **copy(): Returns a copy of the list**
@@ -30,7 +28,6 @@ Output
 
 `items.count("element1")`
 
-Output
 > 2
 
 **extend(): Add the elements of a list (or any iterable), to the end of the current list**
@@ -43,14 +40,12 @@ Output
 
 `list1`
 
-Output
 > ['A', 'B', 'C', 1, 2, 3]
 
 **index(): Returns the index of the first element with the specified value**
 
 `list1.index("A")`
 
-Output
 > 0
 
 **insert(): Adds an element at the specified position**
@@ -69,7 +64,31 @@ Output
 
 > ['A', 'B', 'C', 1, 2, 3]
 
+**list1.remove(): Removes the first item with the specified value**
 
+`list1.remove(3)`
+
+`list1`
+
+> ['A', 'B', 'C', 1, 2]
+
+**reverse(): Reverses the order of the list**
+
+`list1.reverse()`
+
+`list1`
+
+> [2, 1, 'C', 'B', 'A']
+
+**sort(): Sorts the list**
+
+`list3 = [3,6,4,8,1]`
+
+`list3.sort()`
+
+`list3`
+
+> [1, 3, 4, 6, 8]
 
 
 
