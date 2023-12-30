@@ -10,10 +10,10 @@
 
 `items = []`
 
-`items.append("item1")`
+`items.append("element1")`
 
  Output
- > ['item1']
+ > ['element1']
 
 **clear(): Removes all the elements from the list**
 
@@ -26,12 +26,12 @@ Output
 
 **count(): Returns the number of elements with the specified value**
 
-`items.append("item2")`
+`items = ["element1", "element1"]`
 
-`items.count("item2")`
+`items.count("element1")`
 
 Output
-> 1
+> 2
 
 **extend(): Add the elements of a list (or any iterable), to the end of the current list**
 
@@ -45,6 +45,44 @@ Output
 
 Output
 > ['A', 'B', 'C', 1, 2, 3]
+
+**index(): Returns the index of the first element with the specified value**
+
+`list1.index("A")`
+
+Output
+> 0
+
+**insert(): Adds an element at the specified position**
+
+`list1.insert(3,"D")`
+
+`list1`
+
+> ['A', 'B', 'C', 'D', 1, 2, 3]
+
+**pop(): Removes the element at the specified position**
+
+`list1.pop(3)`
+
+`list1`
+
+> ['A', 'B', 'C', 1, 2, 3]
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## Dictionaries
 
