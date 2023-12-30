@@ -6,7 +6,7 @@
 
 ## Lists
 
-append(): add items to list
+**append(): Adds an element at the end of the list**
 
 `items = []`
 
@@ -15,14 +15,16 @@ append(): add items to list
  Output
  > ['item1']
 
-clear(): clear all items from a list
+**clear(): Removes all the elements from the list**
 
 `items.clear()`
 
 Output
 > []
 
-count(): count occurences of an item
+**copy(): Returns a copy of the list**
+
+**count(): Returns the number of elements with the specified value**
 
 `items.append("item2")`
 
@@ -31,7 +33,18 @@ count(): count occurences of an item
 Output
 > 1
 
+**extend(): Add the elements of a list (or any iterable), to the end of the current list**
 
+`list1 = ["A", "B","C"]`
+
+`list2 = [1,2,3]`
+
+`list1.extend(list2)`
+
+`list1`
+
+Output
+> ['A', 'B', 'C', 1, 2, 3]
 
 ## Dictionaries
 
