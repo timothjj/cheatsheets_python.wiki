@@ -4,11 +4,11 @@
 
 **capitalize(): Converts the first character to upper case**
 
-`variable = "string"`
+`variable = "mississippi"`
 
 `variable.capitalize()`
 
-> 'String'
+> 'Mississippi'
 
 
 
