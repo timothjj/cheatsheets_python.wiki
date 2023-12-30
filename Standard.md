@@ -2,7 +2,15 @@
 
 ## Variables
 
+**capitalize(): Converts the first character to upper case**
+
 `variable = "string"`
+
+`variable.capitalize()`
+
+> 'String'
+
+
 
 ## Lists
 
