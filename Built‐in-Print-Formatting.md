@@ -69,7 +69,7 @@
 
 > My name is John, I'm 36
 
-
+REFERENCE: [https://www.w3schools.com/python/ref_string_format.asp](https://www.w3schools.com/python/ref_string_format.asp) 
 
 
 
