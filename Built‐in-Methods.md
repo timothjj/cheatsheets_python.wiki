@@ -106,9 +106,37 @@
 
 **maketrans(): Returns a translation table to be used in translations**
 
+`txt = "Hi Sam!"`
+
+`x = "mSa"`
+
+`y = "eJo"`
+
+`mytable = str.maketrans(x, y)`
+
+`print(txt.translate(mytable))`
+
+> Hi Joe!
+
 **partition(): Returns a tuple where the string is parted into three parts**
 
+`txt = "I could eat bananas all day"`
+
+`x = txt.partition("bananas")`
+
+`print(x)`
+
+> ('I could eat ', 'bananas', ' all day')
+
 **replace(): Returns a string where a specified value is replaced with a specified value**
+
+`txt = "I like bananas"`
+
+`x = txt.replace("bananas", "apples")`
+
+`print(x)`
+
+> I like apples
 
 **rfind(): Searches the string for a specified value and returns the last position of where it was found**
 
@@ -124,7 +152,17 @@
 
 **split(): Splits the string at the specified separator, and returns a list**
 
+`txt = "welcome to the jungle"`
+
+`x = txt.split()`
+
+`print(x)`
+
+> ['welcome', 'to', 'the', 'jungle']
+
 **splitlines(): Splits the string at line breaks and returns a list**
+
+
 
 **startswith(): Returns true if the string starts with the specified value**
 
@@ -135,6 +173,18 @@
 **title(): Converts the first character of each word to upper case**
 
 **translate(): Returns a translated string**
+
+`txt = "Hi Sam!"`
+
+`x = "mSa"`
+
+`y = "eJo"`
+
+`mytable = str.maketrans(x, y)`
+
+`print(txt.translate(mytable))`
+
+> Hi Joe!
 
 **upper(): Converts a string into upper case**
 
