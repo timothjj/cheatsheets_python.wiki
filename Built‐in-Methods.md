@@ -50,6 +50,12 @@
 
 **index(): Searches the string for a specified value and returns the position of where it was found**
 
+`variable = "Mississippi River"`
+
+`variable.index("s")`
+
+> 3
+
 **isalnum(): Returns True if all characters in the string are alphanumeric**
 
 **isalpha(): Returns True if all characters in the string are in the alphabet**
@@ -76,11 +82,27 @@
 
 **join(): Converts the elements of an iterable into a string**
 
+`mylist = ["Mississippi", "River"]`
+
+`joined = " ".join(mylist)`
+
+`print(joined)`
+
+> Mississippi River
+
 **ljust(): Returns a left justified version of the string**
 
 **lower(): Converts a string into lower case**
 
 **lstrip(): Returns a left trim version of the string**
+
+`txt = "     banana     "`
+
+`x = txt.lstrip()`
+
+`print("of all fruits", x, "is my favorite")`
+
+> of all fruits banana      is my favorite
 
 **maketrans(): Returns a translation table to be used in translations**
 
