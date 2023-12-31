@@ -10,18 +10,37 @@
 
 > 'Mississippi'
 
-
 **center(): Returns a centered string**
 
 **count(): Returns the number of times a specified value occurs in a string**
 
+`variable = "mississippi"`
+
+`variable.count("s")`
+
+> 4
+
 **encode(): Returns an encoded version of the string**
 
+`variable.encode(encoding='utf-8', errors='strict')`
+
 **endswith(): Returns true if the string ends with the specified value**
+
+`variable = "mississippi"`
+
+`variable.endswith("ippi")`
+
+> True
 
 **expandtabs(): Sets the tab size of the string**
 
 **find(): Searches the string for a specified value and returns the position of where it was found**
+
+`variable = "Mississippi River"`
+
+`variable.find("v")`
+
+> 14
 
 **format(): Formats specified values in a string**
 
