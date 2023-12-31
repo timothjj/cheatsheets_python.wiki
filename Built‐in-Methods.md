@@ -44,6 +44,8 @@
 
 **format(): Formats specified values in a string**
 
+[Format strings for printing](https://github.com/timothjj/cheatsheets_python/wiki/Built%E2%80%90in-Print-Formatting)
+
 **format_map(): Formats specified values in a string**
 
 **index(): Searches the string for a specified value and returns the position of where it was found**
