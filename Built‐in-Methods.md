@@ -162,7 +162,13 @@
 
 **splitlines(): Splits the string at line breaks and returns a list**
 
+`txt = "Thank you for the music\nWelcome to the jungle"`
 
+`x = txt.splitlines()`
+
+`print(x)`
+
+> ['Thank you for the music', 'Welcome to the jungle']
 
 **startswith(): Returns true if the string starts with the specified value**
 
@@ -189,8 +195,6 @@
 **upper(): Converts a string into upper case**
 
 **zfill(): Fills the string with a specified number of 0 values at the beginning**
-
-
 
 ## Lists
 
