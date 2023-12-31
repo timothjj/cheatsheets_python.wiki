@@ -282,21 +282,9 @@
 
 > [1, 3, 4, 6, 8]
 
-
-
-
-
-
-
-
-
-
-
-
-
-
 ## Dictionaries
 
 `dict = {}`
 
 
+REFERENCE = [https://www.w3schools.com/python/python_reference.asp](https://www.w3schools.com/python/python_reference.asp)
