@@ -132,7 +132,17 @@ dirnames is a list of the names of the subdirectories in dirpath (excluding '.' 
 
 filenames is a list of the names of the non-directory files in dirpath.
 
+`# Create a list of every path in the directory`
 
+`paths = []`
+
+`for dirpath, dirnames, filenames in os.walk(directory):`
+
+`    for filename in filenames:`
+
+`        paths.append(os.path.join(root, filename))`
+
+end
 
 
 
