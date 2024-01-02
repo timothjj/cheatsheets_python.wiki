@@ -4,25 +4,25 @@ os.chdir(path)
 
 Change the current working directory to the specified path.
 
-## os.chmod()
+### os.chmod()
 
 os.chmod(path, mode, *, dir_fd=None, follow_symlinks=True)
 
 Change the access permissions of a file.
 
-## os.chown()
+### os.chown()
 
 os.chown(path, uid, gid, *, dir_fd=None, follow_symlinks=True)
 
 Change the owner and group id of path to the numeric uid and gid.
 
-## os.listdir()
+### os.listdir()
 
 os.listdir(path=None)
 
 Return a list containing the names of the files in the directory.
 
-## os.makedirs()
+### os.makedirs()
 
 os.makedirs(name, mode=511, exist_ok=False)
 
@@ -36,10 +36,30 @@ If the target directory already exists, raise an OSError if exist_ok is False.
 
 Otherwise no exception is raised.  This is recursive.
 
+### os.mkdir()
 
+os.mkdir(path, mode=511, *, dir_fd=None)
 
+Create a directory.
 
+### os.remove()
 
+os.remove(path, *, dir_fd=None)
+
+Remove a file (same as unlink()).
+
+### os.removedirs()
+
+os.removedirs(name)
+Docstring:
+removedirs(name)
+
+Super-rmdir; remove a leaf directory and all empty intermediate ones.
+  
+Works like rmdir except that, if the leaf directory is successfully removed, directories corresponding to rightmost path
+segments will be pruned away until either the whole path is consumed or an error occurs.  
+
+Errors during this latter phase are ignored -- they generally mean that a directory was not empty.
 
 
 
