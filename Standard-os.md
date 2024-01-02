@@ -167,6 +167,7 @@ Example from [Documents/KM/dedup_directory_by_md5.ipynb](Documents/KM/dedup_dire
 `            shutil.move(renamed, shredder)`
 
 `    except:`
+
 `        pass`
 
 
