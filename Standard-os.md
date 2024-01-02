@@ -102,8 +102,35 @@ src_dir_fd and dst_dir_fd, may not be implemented on your platform.
 
 If they are unavailable, using them will raise a NotImplementedError.
 
+### os.rmdir()
 
+os.rmdir(path, *, dir_fd=None)
 
+Remove a directory.
+
+If dir_fd is not None, it should be a file descriptor open to a directory,
+
+and path should be relative; path will then be relative to that directory.
+
+dir_fd may not be implemented on your platform.
+
+If it is unavailable, using it will raise a NotImplementedError.
+
+### os.walk()
+
+os.walk(top, topdown=True, onerror=None, followlinks=False)
+
+Directory tree generator.
+
+For each directory in the directory tree rooted at top (including top itself, but excluding '.' and '..'), yields a 3-tuple
+
+dirpath, dirnames, filenames
+
+dirpath is a string, the path to the directory.  
+
+dirnames is a list of the names of the subdirectories in dirpath (excluding '.' and '..').
+
+filenames is a list of the names of the non-directory files in dirpath.
 
 
 
