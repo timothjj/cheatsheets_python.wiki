@@ -146,7 +146,7 @@ Example from [Documents/KM/dedup_directory_by_md5.ipynb](Documents/KM/dedup_dire
 
 Example from [Documents/KM/dedup_directory_by_md5.ipynb](Documents/KM/dedup_directory_by_md5.ipynb)
 
-# Move duplicate files to folder for shredding using shutil and random (to deal with duplicate file names)
+`# Move duplicate files to folder for shredding using shutil and random (to deal with duplicate file names)`
 
 `shredder = "/Users/timjackson/Documents/shredder"`
 
