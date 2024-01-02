@@ -132,6 +132,8 @@ dirnames is a list of the names of the subdirectories in dirpath (excluding '.' 
 
 filenames is a list of the names of the non-directory files in dirpath.
 
+Example from [Documents/KM/dedup_directory_by_md5.ipynb](Documents/KM/dedup_directory_by_md5.ipynb)
+
 `# Create a list of every path in the directory`
 
 `paths = []`
@@ -142,7 +144,35 @@ filenames is a list of the names of the non-directory files in dirpath.
 
 `        paths.append(os.path.join(root, filename))`
 
-end
+Example from [Documents/KM/dedup_directory_by_md5.ipynb](Documents/KM/dedup_directory_by_md5.ipynb)
+
+# Move duplicate files to folder for shredding using shutil and random (to deal with duplicate file names)
+
+`shredder = "/Users/timjackson/Documents/shredder"`
+
+`for i in range(len(values)):`
+
+`    try:`
+
+`        if os.path.isfile(values[i]):`
+
+`            shutil.move(values[i], shredder)`
+
+`        else:`
+
+`            number = str(int(random.random()*100000000000000000))`
+
+`            renamed = os.rename(values[i], (values[i]+number))`
+
+`            shutil.move(renamed, shredder)`
+
+`    except:`
+
+`        pass`
+
+
+
+EOF
 
 
 
