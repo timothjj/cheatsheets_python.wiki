@@ -56,8 +56,7 @@ removedirs(name)
 
 Super-rmdir; remove a leaf directory and all empty intermediate ones.
   
-Works like rmdir except that, if the leaf directory is successfully removed, directories corresponding to rightmost path
-segments will be pruned away until either the whole path is consumed or an error occurs.  
+Works like rmdir except that, if the leaf directory is successfully removed, directories corresponding to rightmost path segments will be pruned away until either the whole path is consumed or an error occurs.  
 
 Errors during this latter phase are ignored -- they generally mean that a directory was not empty.
 
